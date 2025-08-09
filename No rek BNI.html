@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Salin Nomor Rekening</title>
+<style>
+body{font-family:sans-serif;display:flex;align-items:center;justify-content:center;height:100vh;background:#faf7f2;}
+.card{background:#fff;padding:20px;border-radius:10px;box-shadow:0 4px 20px rgba(0,0,0,0.1);text-align:center;}
+button{padding:10px 16px;border:none;border-radius:6px;background:#007bff;color:white;font-size:16px;cursor:pointer;}
+button:hover{background:#0056b3;}
+</style>
+</head>
+<body>
+<div class="card">
+  <h2>Wedding Gift — Cashless</h2>
+  <p>BNI • 394300458<br>a/n Rani Permatasari</p>
+  <button onclick="copyRekening()">Salin Nomor Rekening</button>
+  <p id="msg" style="color:green;margin-top:10px;"></p>
+</div>
+<script>
+function copyRekening(){
+  navigator.clipboard.writeText("394300458").then(function(){
+    document.getElementById('msg').innerText="Nomor rekening tersalin ✅";
+  });
+}
+</script>
+</body>
+</html>
